@@ -2061,6 +2061,9 @@ class Constant(Field[_ContantT]):
         if kwargs.get("allow_none") is None and constant is None:
             self.allow_none = True
 
+    def _serialize(self, value, **kwargs) -> _ContantT:
+        return self.constant
+
     def _deserialize(self, value, **kwargs) -> _ContantT:
         return self.constant
 

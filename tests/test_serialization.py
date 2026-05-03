@@ -877,7 +877,7 @@ class TestFieldSerialization:
 
     def test_constant_field_serialization(self):
         field = fields.Constant("something")
-        assert field.serialize("something") == "something"
+        assert field.serialize("whatever") == "something"
 
     def test_constant_is_always_included_in_serialized_data(self):
         class MySchema(Schema):
