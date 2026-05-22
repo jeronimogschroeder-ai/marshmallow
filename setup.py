@@ -7,7 +7,7 @@ EXTRAS_REQUIRE = {
         "mypy==0.902",
         "flake8==3.9.2",
         "flake8-bugbear==21.4.3",
-        "pre-commit~=2.4",
+        "pre-commit~=4.3",
     ],
     "docs": [
         "sphinx==4.0.2",
