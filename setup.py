@@ -5,7 +5,7 @@ EXTRAS_REQUIRE = {
     "tests": ["pytest", "pytz", "simplejson"],
     "lint": [
         "mypy==0.902",
-        "flake8==3.9.2",
+        "flake8==7.3.0",
         "flake8-bugbear==21.4.3",
         "pre-commit~=2.4",
     ],
