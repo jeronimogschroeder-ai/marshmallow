@@ -6,7 +6,7 @@ EXTRAS_REQUIRE = {
     "lint": [
         "mypy==0.902",
         "flake8==3.9.2",
-        "flake8-bugbear==21.4.3",
+        "flake8-bugbear==24.12.12",
         "pre-commit~=2.4",
     ],
     "docs": [
