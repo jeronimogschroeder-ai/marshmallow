@@ -12,7 +12,7 @@ EXTRAS_REQUIRE = {
     "docs": [
         "sphinx==4.0.2",
         "sphinx-issues==1.2.0",
-        "alabaster==0.7.12",
+        "alabaster==1.0.0",
         "sphinx-version-warning==1.1.2",
         "autodocsumm==0.2.4",
     ],
